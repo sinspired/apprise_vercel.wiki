@@ -32,7 +32,9 @@
 
 支持 `100+` 通知渠道，完整列表请查阅 [Apprise 官方 Wiki]([https://](https://github.com/caronc/apprise/wiki))
 
-- Telegram: `tgram://BOT_TOKEN/CHAT_ID` [📑](tgram.md)
+[3分钟搞定常用通知渠道设置](快速设置教程.md)
+
+- Telegram: `tgram://BOT_TOKEN/CHAT_ID` [详细教程](Telegram.md)
 - Discord: `discord://WEBHOOK_ID/WEBHOOK_TOKEN`
 - 钉钉 (DingTalk): `dingtalk://TOKEN`
 - 邮件 (Email): `mailto://user:pass@smtp.example.com:587`
