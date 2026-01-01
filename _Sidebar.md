@@ -1,6 +1,4 @@
-# Apprise Notify
-
-## [概述](Home)
+# [Apprise Notify](Home)
 
 ## ⚡️ [快速设置教程](快速设置教程)
 
