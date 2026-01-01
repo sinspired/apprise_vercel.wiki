@@ -1,7 +1,8 @@
-# 📢 Apprise Vercel Notify
+## 📢 Apprise Vercel Notify
 
-**无服务器极简通知服务**  
-支持向 Telegram、Email、钉钉、企业微信 等 100+ 目标发送通知。
+## 介绍
+
+Apprise Vercel 是一个**无服务器极简通知服务**，它的主要设计目的是消除不同通知服务之间使用上的不一致性。通过利用一个简单的 URL 字符串，你可以向 Telegram、Email、钉钉、企业微信 等 `100+` 目标发送通知。
 
 ![Apprise](https://img.shields.io/badge/Apprise-1.9.6-00A98F)
 ![Runtime](https://img.shields.io/badge/Runtime-Vercel%20Serverless-000000?logo=vercel&logoColor=white)
