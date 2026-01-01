@@ -1,13 +1,13 @@
 > [!NOTE]
 > Apprise Vercel 是一个**无服务器极简通知服务**，它的主要设计目的是消除不同通知服务使用上的不一致。通过利用一个简单的 URL 字符串，你可以向 **Bark、Ntfy、Telegram、Email、钉钉、企业微信** 等 `100+` 目标发送通知。
 
-# 预览
+# Preview
 
-<!-- ![Apprise 预览](https://raw.githubusercontent.com/sinspired/apprise_vercel/main/public/static/Apprise_OG.png) -->
+<a href=<https://github.com/sinspired/apprise_vercel>
+<img width=660 src='https://raw.githubusercontent.com/sinspired/apprise_vercel/main/public/static/Apprise_OG.png'>
+</a>
 
-<a href=https://github.com/sinspired/apprise_vercel><img width=650 src='https://raw.githubusercontent.com/sinspired/apprise_vercel/main/public/static/Apprise_OG.png'></a>
-
-# 快速调用
+# API
 
 ```Bash
 curl -X POST "https://您的域名/notify" \
