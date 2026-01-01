@@ -6,20 +6,20 @@
 
 | 目标 | 快速上手 | 平台 | 快速格式 |
 | :-------------------| :-| :-: | :-----------------------------------|
-| [Bark ⓘ](Bark.md) | ⭐⭐⭐⭐⭐ | iOS | [ⓘ](Telegram.md) `bark://DEVICE_KEY` |
-| [Ntfy ⓘ](Ntfy.md) | ⭐⭐⭐⭐⭐ | iOS + Android | `ntfy://TOPIC` |
+| [Bark ⓘ](Bark) | ⭐⭐⭐⭐⭐ | iOS | [ⓘ](Telegram) `bark://DEVICE_KEY` |
+| [Ntfy ⓘ](Ntfy) | ⭐⭐⭐⭐⭐ | iOS + Android | `ntfy://TOPIC` |
 
 ## 🗨️ 社交软件通知
 
 | 目标 | 快速上手 | 快速格式 |
 | :-------------------| :-----| :-----------------------------------|
-| [Telegram ⓘ](Telegram.md) | ⭐⭐⭐ | `tgram://BOT_TOKEN/CHAT_ID` |
-| [Discord ⓘ](Discord.md) | ⭐⭐⭐ | `discord://WEBHOOK_ID/WEBHOOK_TOKEN` |
-| [Line ⓘ](Line.md) | ⭐⭐ | `line://ACCESS_TOKEN` |
-| [Slack ⓘ](Slack.md) | ⭐⭐⭐ | `slack://TOKEN/CHANNEL` |
-| [Whatsapp ⓘ](Whatsapp.md) | ⭐⭐ | `whatsapp://PHONE_NUMBER` |
-| [X (Twitter) ⓘ](X.md) | ⭐⭐ | `twitter://CONSUMER_KEY/CONSUMER_SECRET/ACCESS_TOKEN/ACCESS_SECRET` |
-| [飞书 ⓘ](Feishu.md) | ⭐⭐⭐ | `feishu://APP_ID/APP_SECRET/CHAT_ID` |
-| [钉钉 ⓘ](DingTalk.md) | ⭐⭐⭐ | `dingtalk://ACCESS_TOKEN` |
-| [企业微信 ⓘ](WeCom.md) | ⭐⭐⭐ | `wecom://CORP_ID/AGENT_ID/SECRET` |
-| [邮件 (Email) ⓘ](Email.md) | ⭐⭐⭐⭐ | `mailto://USER:PASSWORD@SMTP_SERVER:PORT` |
+| [Telegram ⓘ](Telegram) | ⭐⭐⭐ | `tgram://BOT_TOKEN/CHAT_ID` |
+| [Discord ⓘ](Discord) | ⭐⭐⭐ | `discord://WEBHOOK_ID/WEBHOOK_TOKEN` |
+| [Line ⓘ](Line) | ⭐⭐ | `line://ACCESS_TOKEN` |
+| [Slack ⓘ](Slack) | ⭐⭐⭐ | `slack://TOKEN/CHANNEL` |
+| [Whatsapp ⓘ](Whatsapp) | ⭐⭐ | `whatsapp://PHONE_NUMBER` |
+| [X (Twitter) ⓘ](X) | ⭐⭐ | `twitter://CONSUMER_KEY/CONSUMER_SECRET/ACCESS_TOKEN/ACCESS_SECRET` |
+| [飞书 ⓘ](Feishu) | ⭐⭐⭐ | `feishu://APP_ID/APP_SECRET/CHAT_ID` |
+| [钉钉 ⓘ](DingTalk) | ⭐⭐⭐ | `dingtalk://ACCESS_TOKEN` |
+| [企业微信 ⓘ](WeCom) | ⭐⭐⭐ | `wecom://CORP_ID/AGENT_ID/SECRET` |
+| [邮件 (Email) ⓘ](Email) | ⭐⭐⭐⭐ | `mailto://USER:PASSWORD@SMTP_SERVER:PORT` |
