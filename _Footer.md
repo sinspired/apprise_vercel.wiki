@@ -1,1 +1,3 @@
-- ⚡️ [快速设置教程](快速设置教程)
+---
+
+© 2026 Apprise Vercel Notify · [返回首页](Home) · [GPL-3.0 License](LICENSE)
