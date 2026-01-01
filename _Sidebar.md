@@ -1,8 +1,8 @@
-# 📢 [Apprise Vercel Notify](Home)
+# 📢 [Apprise Vercel Notify](Quick-Start)
 
 ## 🚀 快速开始
 
-- ⚡️ [一分钟获取通知 URL](Quick Start)
+- ⚡️ [一分钟获取通知 URL](Quick-Start)
 
 ## 📱 手机通知
 
