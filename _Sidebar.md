@@ -2,13 +2,13 @@
 - [🛠️ 一键部署](Deploy)
 - [🤖 API 调用](API调用)
   
-## 📱 手机通知
+### 📱 手机通知
 
 - [Bark (iOS)](Bark)
 - [Ntfy (iOS + Android)](Ntfy)
 - [Gotify (Android + Web)](Gotify)
 
-## 💬 社交软件
+### 💬 社交软件
 
 - [Telegram](Telegram)
 - [Discord](Discord)
