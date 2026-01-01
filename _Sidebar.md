@@ -1,7 +1,9 @@
 # 📢 快速开始
 
-- ⚡️ [一分钟获取通知 URL](Quick-Start)
-
+- [⚡️ 1 分钟搞定常用通知渠道](Quick_Start)
+- [🛠️ 一键部署](Deploy)
+- [🤖 API 调用](API调用)
+  
 ## 📱 手机通知
 
 - [Bark (iOS)](Bark)
@@ -20,10 +22,6 @@
 - [钉钉](DingTalk)
 - [企业微信](WeCom)
 - [邮件 (Email)](Email)
-
-## 🤖 API
-
-- [API 调用](API调用)
 
 ## 📄 许可证
 

@@ -1,8 +1,11 @@
 # 欢迎来到项目 Wiki 🎉
 
+![Apprise Open Graph](https://apprise.linkpc.dpdns.org/static/Apprise_OG.png "Apprise 预览")
+
 这里是本项目的知识库，包含安装、使用、开发和常见问题的说明。
 
-👉 如果你是新用户，请先阅读 [[Setup|安装与配置]]。  
-👉 想快速上手？请查看 [[Usage|使用指南]]。
+👉 快速设置通知渠道 [[Quick_Start|1分钟搞定常用通知渠道]]。  
+👉 一键部署到 Vercel [[Deploy|一键部署]]。
+👉 API 调用方法 [[API调用]]。
 
-更多内容请通过左侧目录浏览。
+更多内容请通过侧边栏目录浏览。
