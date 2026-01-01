@@ -3,9 +3,7 @@
 
 # Preview
 
-<a href=<https://github.com/sinspired/apprise_vercel>
-<img width=660 src='https://raw.githubusercontent.com/sinspired/apprise_vercel/main/public/static/Apprise_OG.png'>
-</a>
+<img src='https://raw.githubusercontent.com/sinspired/apprise_vercel/main/public/static/Apprise_OG.png' width='660' />
 
 # API
 
