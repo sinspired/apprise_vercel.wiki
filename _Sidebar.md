@@ -1,4 +1,4 @@
-### Apprise Vercel
+## Apprise Vercel
 
 - [⚡️ 1 分钟搞定常用通知渠道](Quick_Start)
 - [🛠️ 一键部署](Deploy)
