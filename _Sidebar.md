@@ -2,7 +2,7 @@
 
 ## 🚀 快速开始
 
-- ⚡️ [一分钟获取通知 URL](Quick_Setup)
+- ⚡️ [一分钟获取通知 URL](Quick Start)
 
 ## 📱 手机通知
 
