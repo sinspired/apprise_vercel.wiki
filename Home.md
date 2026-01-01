@@ -6,5 +6,3 @@
 - [⚡️ 1 分钟搞定常用通知渠道](快速搞定常用通知渠道)
 - [🛠️ 一键部署](Deploy)
 - [🤖 API 调用](API调用)
-
-![Apprise 预览](https://raw.githubusercontent.com/sinspired/apprise_vercel/main/public/static/Apprise_OG.png)
