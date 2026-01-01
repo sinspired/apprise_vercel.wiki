@@ -11,7 +11,7 @@ Apprise Vercel 是一个**无服务器极简通知服务**，它的主要设计�
 - [Bark (iOS)](Bark)
 - [Ntfy (iOS + Android)](Ntfy)
 
-## 💬 社交软件
+## 💬 社交软件通知
 
 - [Telegram](Telegram)
 - [Discord](Discord)
