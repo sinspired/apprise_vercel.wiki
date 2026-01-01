@@ -2,3 +2,5 @@
 
 
 <a href=https://github.com/sinspired/apprise_vercel><img width=1000 src='https://raw.githubusercontent.com/sinspired/apprise_vercel/main/public/static/Apprise_OG.png'></a>
+
+![Apprise Vercel UI](https://raw.githubusercontent.com/sinspired/apprise_vercel/main/public/static/Apprise_OG.png)
