@@ -22,7 +22,3 @@
 - [钉钉](DingTalk)
 - [企业微信](WeCom)
 - [邮件 (Email)](Email)
-
-## 📄 许可证
-
-- [GPL-3.0 License](LICENSE)
