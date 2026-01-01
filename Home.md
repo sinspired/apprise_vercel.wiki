@@ -3,6 +3,6 @@
 
 # 预览
 
-![Apprise 预览](https://raw.githubusercontent.com/sinspired/apprise_vercel/main/public/static/Apprise_OG.png)
+<!-- ![Apprise 预览](https://raw.githubusercontent.com/sinspired/apprise_vercel/main/public/static/Apprise_OG.png) -->
 <!-- 
 <a href=https://github.com/sinspired/apprise_vercel><img width=600 src='https://raw.githubusercontent.com/sinspired/apprise_vercel/main/public/static/Apprise_OG.png'></a> -->
