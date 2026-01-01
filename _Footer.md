@@ -1,4 +1,4 @@
-[🏠 返回首页](Home) | [📦 查看仓库](https://github.com/sinspired/apprise_vercel) | [⚡️ 1分钟搞定通知渠道设置](快速设置教程)
+[🏠 返回首页](Home) | [📦 查看仓库](https://github.com/sinspired/apprise_vercel) | [⚡️ 1分钟搞定通知渠道设置](快速搞定常用通知渠道)
 
 欢迎反馈问题，交流使用体验！
 
