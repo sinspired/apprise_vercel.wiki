@@ -1,6 +1,6 @@
 [返回首页](Home) | [查看仓库](https://github.com/sinspired/apprise_vercel)
 
-📱 通知渠道: [Telegram](Telegram) · [Discord](Discord) · [Bark](Bark) · [Ntfy](Ntfy) · [钉钉](DingTalk) · [企业微信](WeCom) · [Email](Email)
+常用通知: [Telegram](Telegram) · [Discord](Discord) · [Bark](Bark) · [Ntfy](Ntfy) · [钉钉](DingTalk) · [企业微信](WeCom) · [Email](Email)
 
 ```bash
 curl -X POST "https://您的域名/notify" \
