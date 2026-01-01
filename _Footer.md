@@ -1,3 +1,3 @@
----
-
-© 2026 Apprise Vercel Notify · [返回首页](Home) · [GPL-3.0 License](LICENSE)
+<p align="center">
+  © 2026 Apprise Vercel Notify · <a href="Home">返回首页</a> · <a href="LICENSE">GPL-3.0 License</a>
+</p>
