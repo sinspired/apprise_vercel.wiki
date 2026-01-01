@@ -22,6 +22,6 @@
 - [企业微信](WeCom)
 - [邮件 (Email)](Email)
 
-**👥 讨论**
+## 👥 讨论
 
 > Telegram 频道: [关注](https://t.me/sinspired_ai)  
