@@ -1,5 +1,7 @@
 ## 📢 Apprise Vercel Notify
 
+欢迎来到项目 Wiki！请先阅读 [[Home]]，然后查看 [[Setup|安装说明]] 和 [[Usage]]。
+
 ## 介绍
 
 Apprise Vercel 是一个**无服务器极简通知服务**，它的主要设计目的是消除不同通知服务之间使用上的不一致性。通过利用一个简单的 URL 字符串，你可以向 Telegram、Email、钉钉、企业微信 等 `100+` 目标发送通知。
