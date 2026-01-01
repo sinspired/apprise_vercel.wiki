@@ -25,4 +25,4 @@
 
 ## 👥 讨论
 
-- Telegram 频道: [关注](https://t.me/sinspired_ai)
+> Telegram 频道: [关注](https://t.me/sinspired_ai)  
