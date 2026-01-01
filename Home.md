@@ -6,3 +6,17 @@
 <!-- ![Apprise 预览](https://raw.githubusercontent.com/sinspired/apprise_vercel/main/public/static/Apprise_OG.png) -->
 
 <a href=https://github.com/sinspired/apprise_vercel><img width=600 src='https://raw.githubusercontent.com/sinspired/apprise_vercel/main/public/static/Apprise_OG.png'></a>
+
+# 快速调用
+
+```Bash
+curl -X POST "https://您的域名/notify" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "urls": "tgram://BOT_TOKEN/CHAT_ID, mailto://user:pass@gmail.com",
+    "title": "服务器警告",
+    "body": "检测到 CPU 使用率过高！",
+    "type": "warning",
+    "format": "text"
+  }'
+```
