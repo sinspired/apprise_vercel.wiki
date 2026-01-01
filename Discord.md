@@ -23,8 +23,8 @@ discord://123456789012345678/abcdefghijklmnopqrstuvwxyz
 
 ## 📘 使用文档
 
-<https://discord.com/developers/docs/resources/webhook>
+(https://discord.com/developers/docs/resources/webhook)
 
 ## 📥 下载
 
-官网：<https://discord.com>
+官网：(https://discord.com)

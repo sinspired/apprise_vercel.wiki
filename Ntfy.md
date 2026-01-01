@@ -29,6 +29,16 @@ ntfy://user:pass@ntfy.sh/mytopic
 
 ## 📥 下载
 
-Ntfy 官网: <https://ntfy.sh>
+Ntfy 官网: (https://ntfy.sh)
 
- <p><a href="https://play.google.com/store/apps/details?id=io.heckel.ntfy"><img width=170 src='https://docs.ntfy.sh/static/img/badge-googleplay.png'></a> <a href=https://f-droid.org/en/packages/io.heckel.ntfy/ ><img width=170 src='https://ntfy.sh/_next/static/media/badge-fdroid.f6ae6646.png' ></a> <a href=https://apps.apple.com/us/app/ntfy/id1625396347><img width=150 src='https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg'></a></p>
+<p>
+  <a href="https://play.google.com/store/apps/details?id=io.heckel.ntfy">
+    <img width="170" src="https://docs.ntfy.sh/static/img/badge-googleplay.png" alt="Google Play 下载"/>
+  </a>
+  <a href="https://f-droid.org/en/packages/io.heckel.ntfy/">
+    <img width="170" src="https://ntfy.sh/_next/static/media/badge-fdroid.f6ae6646.png" alt="F-Droid 下载"/>
+  </a>
+  <a href="https://apps.apple.com/us/app/ntfy/id1625396347">
+    <img width="150" src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="App Store 下载"/>
+  </a>
+</p>

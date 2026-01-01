@@ -19,4 +19,4 @@
 
 ## 📥 下载
 
-官网：<https://telegram.org>
+官网：(https://telegram.org)

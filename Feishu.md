@@ -22,8 +22,8 @@ feishu://cli_9f8a1234567890ab/csk_abcdef1234567890/oc_abcdef1234567890
 
 ## 📘 使用文档
 
-<https://open.feishu.cn>
+(https://open.feishu.cn)
 
 ## 📥 下载
 
-官网：<https://www.feishu.cn>
+官网：(https://www.feishu.cn)
