@@ -1,19 +1,27 @@
 # 📢 [Apprise Vercel Notify](Home)
 
-## 🛠️ 部署
+## 🚀 快速开始
 
-- [部署到 Vercel](部署)
+- ⚡️ [一分钟获取通知 URL](快速设置教程)
 
-## 🔔 通知渠道
+## 📱 手机通知
 
-- [快速设置教程](快速设置教程)
-  - 📱 [Telegram](Telegram)
-  - 💬 [Discord](Discord)
-  - 🐧 [钉钉 (DingTalk)](DingTalk)
-  - 📧 [邮件 (Email)](Email)
-  - 🍎 [Bark (iOS)](Bark)
-  - 🏢 [企业微信 (WeCom)](WeCom)
-  - 🌐 [Apprise 官方 Wiki](https://github.com/caronc/apprise/wiki)
+- [Bark (iOS)](Bark)
+- [Ntfy (iOS + Android)](Ntfy)
+- [Gotify (Android + Web)](Gotify)
+
+## 💬 社交软件
+
+- [Telegram](Telegram)
+- [Discord](Discord)
+- [Line](Line)
+- [Slack](Slack)
+- [Whatsapp](Whatsapp)
+- [X (Twitter)](X)
+- [飞书](Feishu)
+- [钉钉](DingTalk)
+- [企业微信](WeCom)
+- [邮件 (Email)](Email)
 
 ## 🤖 API
 
