@@ -8,7 +8,6 @@
 
 - [Bark (iOS)](Bark)
 - [Ntfy (iOS + Android)](Ntfy)
-- [Gotify (Android + Web)](Gotify)
 
 ## 💬 社交软件
 
