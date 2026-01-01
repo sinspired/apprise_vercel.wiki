@@ -26,4 +26,4 @@
 ## 👥 讨论
 
 > Telegram 频道: [关注](https://t.me/sinspired_ai)  
-> 使用交流，功能讨论，issure反馈，新版本通知
+> 使用交流，功能讨论
