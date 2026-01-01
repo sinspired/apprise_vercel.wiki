@@ -28,5 +28,5 @@ bark://api.day.app/j300012fl9y0b5AW9g9Nsejb8P
 ## 📥 下载
 
 <a target='_blank' href='https://apps.apple.com/app/bark-custom-notifications/id1403753865'>
-<img src='http://ww2.sinaimg.cn/large/0060lm7Tgw1f1hgrs1ebwj308102q0sp.jpg' width='144' height='49' />
+<img src='https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg' width='144' height='49' />
 </a>
