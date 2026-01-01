@@ -1,4 +1,4 @@
-# Apprise Vercel
+# 文档
 
 > [!NOTE]
 > **Apprise Vercel** 是一个无服务器的极简通知服务，旨在统一不同通知渠道的使用方式。  
@@ -6,8 +6,8 @@
 
 ## 🚀 快速导航
 
-- [[Quick_Start|1分钟搞定常用通知渠道]]
-- [[Deploy|一键部署到 Vercel]]
+- [[1分钟搞定常用通知渠道|Quick_Start]]
+- [[一键部署到 Vercel|Deploy]]
 - [[API调用|API 调用方法]]
 
 更多内容请通过左侧目录浏览。
