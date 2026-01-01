@@ -1,13 +1,7 @@
-<div align="center">
 
-# 📖 Apprise Vercel Notify Wiki
+# 📖 使用文档
 
-**完整文档导航**  
-</br>
-这里是 Apprise Vercel Notify 的使用说明与教程集合。
-
-</div>
-</br>
+Apprise Vercel Notify 的使用说明与教程集合。
 
 ## 🚀 快速开始
 
