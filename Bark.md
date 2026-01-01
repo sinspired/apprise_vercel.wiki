@@ -1,6 +1,7 @@
 # Bark (iOS)
 
-⭐⭐⭐⭐⭐ iOS 首选，因其个性化程度最高，下载和使用方便
+iOS 首选，因其个性化程度最高，下载和使用方便    
+⭐⭐⭐⭐⭐
 
 > [!TIP]  
 > **Bark** 是一款免费的 iOS 推送工具，支持推送分组、自定义图标与铃声、时效性通知、重要警告等高级特性。[ⓘ 查看详细教程](https://github.com/caronc/apprise/wiki/Notify_bark)
