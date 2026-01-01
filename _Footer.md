@@ -1,6 +1,5 @@
+[返回首页](Home) | [查看仓库](https://github.com/sinspired/apprise_vercel)
 
 欢迎反馈问题，交流使用体验！
 
 > Telegram 频道: [关注](https://t.me/sinspired_ai)⁠ 使用交流，功能讨论，issure反馈，新版本通知
-
-📄 本文档属于 Apprise Vercel Notify 项目 · [返回首页](Home) · [GPL-3.0 License](LICENSE)
