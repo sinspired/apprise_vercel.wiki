@@ -1,6 +1,4 @@
-# 📢 [Apprise Vercel Notify](Quick-Start)
-
-## 🚀 快速开始
+# 📢 快速开始
 
 - ⚡️ [一分钟获取通知 URL](Quick-Start)
 
