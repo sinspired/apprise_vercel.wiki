@@ -1,7 +1,7 @@
 # WeCom (企业微信)
 
 > [!TIP]
-> **企业微信** 支持通过应用消息接口向成员或群组发送通知。[ⓘ 查看详细教程](https://github.com/caronc/apprise/wiki/Notify_wecom)
+> **企业微信** 支持通过应用消息接口向成员或群组发送通知。[ⓘ 查看详细教程](https://github.com/caronc/apprise/wiki/Notify_wecombot)
 
 ## 📦 URL 格式
 

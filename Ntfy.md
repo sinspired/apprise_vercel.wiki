@@ -1,6 +1,7 @@
-# Ntfy - ⭐⭐⭐⭐⭐
->
-> [!TIP]  
+# Ntfy
+
+⭐⭐⭐⭐⭐
+ 
 > [ `iOS` + `Android` + `Web` ] 设置极其简单，仅需设置 主题（Topic）即可，但和 [Bark (iOS)](Bark) 相比可选参数较少
 
 > **Ntfy** 是一个开源的推送服务，支持通过主题订阅在 iOS、Android 和 Web 上接收通知。[ⓘ 查看详细教程](https://github.com/caronc/apprise/wiki/Notify_ntfy)
