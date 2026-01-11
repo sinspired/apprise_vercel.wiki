@@ -1,6 +1,6 @@
 # 常用通知渠道
 
-支持 `100+` 通知渠道，完整列表请查阅 [Apprise 官方 Wiki](https://github.com/caronc/apprise/wiki)
+支持 `100+` 通知渠道，完整列表请查阅 [Apprise 官方文档](https://appriseit.com/services)
 
 ## 📱 手机通知
 
