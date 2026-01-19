@@ -1,7 +1,7 @@
 # Feishu (飞书)
 
 > [!TIP]
-> **飞书** 支持通过机器人 Webhook 向群组发送通知。[ⓘ 查看详细教程](https://github.com/caronc/apprise/wiki/Notify_feishu)
+> **飞书** 支持通过机器人 Webhook 向群组发送通知。[ⓘ 查看详细教程](https://appriseit.com/services/feishu)
 
 ## 📦 URL 格式
 

@@ -4,7 +4,7 @@
 # Slack
 
 > [!TIP]
-> **Slack** 支持通过 Webhook 或 Bot Token 向频道发送通知。[ⓘ 查看详细教程](https://github.com/caronc/apprise/wiki/Notify_slack)
+> **Slack** 支持通过 Webhook 或 Bot Token 向频道发送通知。[ⓘ 查看详细教程](https://appriseit.com/services/slack)
 
 ## 📦 URL 格式
 

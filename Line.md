@@ -1,7 +1,7 @@
 # Line
 
 > [!TIP]
-> **Line** 支持通过 Messaging API 向用户或群组发送通知。[ⓘ 查看详细教程](https://github.com/caronc/apprise/wiki/Notify_line)
+> **Line** 支持通过 Messaging API 向用户或群组发送通知。[ⓘ 查看详细教程](https://appriseit.com/services/line)
 
 ## 📦 URL 格式
 

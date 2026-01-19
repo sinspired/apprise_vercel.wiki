@@ -1,9 +1,7 @@
-Discord
-
+````markdown
 # Discord
-
 > [!TIP]
-> **Discord** 支持通过 Webhook 向频道发送通知消息。[ⓘ 查看详细教程](https://github.com/caronc/apprise/wiki/Notify_discord)
+> **Discord** 支持通过 Webhook 向频道发送通知消息。[ⓘ 查看详细教程](https://appriseit.com/services/discord)
 
 ## 📦 URL 格式
 

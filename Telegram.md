@@ -1,7 +1,7 @@
 # Telegram
 
 > [!TIP]
-> 通过 Telegram Bot 向自己、频道、群组发送通知消息。[ⓘ 查看详细教程](https://github.com/caronc/apprise/wiki/Notify_telegram)
+> 通过 Telegram Bot 向自己、频道、群组发送通知消息。[ⓘ 查看详细教程](https://appriseit.com/services/telegram)
 
 ## 📦 URL 格式
 

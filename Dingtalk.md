@@ -1,11 +1,12 @@
 # DingTalk (钉钉)
 
 > [!TIP]
-> **钉钉** 支持通过机器人 Webhook 向群组发送通知。[ⓘ 查看详细教程](https://github.com/caronc/apprise/wiki/Notify_dingtalk)
+> **钉钉** 支持通过机器人 Webhook 向群组发送通知。[ⓘ 查看详细教程](https://appriseit.com/services/dingtalk)
 
 ## 📦 URL 格式
 
 `dingtalk://{access_token}`
+`dingtalk://{ApiKey}/{ToPhoneNo}`
 
 ## ⚡️ 快速步骤
 
