@@ -22,7 +22,7 @@ dingtalk://abcdef1234567890abcdef1234567890
 
 ## 📘 使用文档
 
-[📖 文档](https://open.dingtalk.com)
+- Apprise 服务文档：[钉钉](https://open.dingtalk.com)
 
 ## 📥 下载
 

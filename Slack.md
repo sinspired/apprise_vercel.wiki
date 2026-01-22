@@ -24,8 +24,8 @@ slack://xoxb-1234567890-abcdefghijklmnopqrst/notifications
 
 ## 📘 使用文档
 
-(https://api.slack.com/messaging/webhooks)
+- Apprise 服务文档：[slack](https://appriseit.com/services/slack)
 
 ## 📥 下载
 
-官网：(https://slack.com)
+[Slack 官网](https://slack.com)

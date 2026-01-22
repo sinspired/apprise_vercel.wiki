@@ -26,7 +26,7 @@ bark://api.day.app/j300012fl9y0b5AW9g9Nsejb8P
 
 ## 📘 使用文档
 
-[https://bark.day.app](https://bark.day.app)
+- Apprise 服务文档：[Bark](https://bark.day.app)
 
 ## 📥 下载
 

@@ -31,5 +31,5 @@ twitter://CKEY/CSECRET/ATOKEN/ASECRET/myname?mode=tweet
 
 ## 📘 使用文档
 
-- Apprise（X/Twitter）：<https://appriseit.com/services/#x-formerly-twitter>
-- X 开发者平台：<https://developer.twitter.com/>
+- Apprise（X/Twitter）：[twitter](https://appriseit.com/services/twitter)
+- X 开发者平台：[https://developer.twitter.com/](https://developer.twitter.com/)

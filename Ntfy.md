@@ -26,11 +26,11 @@ ntfy://user:pass@ntfy.sh/mytopic
 
 ## 📘 使用文档
 
-[https://docs.ntfy.sh](https://docs.ntfy.sh)
+- Apprise 服务文档：[Ntfy](https://docs.ntfy.sh)
 
 ## 📥 下载
 
-Ntfy 官网: (<https://ntfy.sh>)
+Ntfy 官网: [https://ntfy.sh](https://ntfy.sh)
 
 <p>
   <a href="https://play.google.com/store/apps/details?id=io.heckel.ntfy">

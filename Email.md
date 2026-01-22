@@ -60,5 +60,4 @@ mailtos://smtp.163.com:465?user=你的账号@163.com&pass=授权码&from=你的�
 
 ## 📘 参考文档
 
-- Apprise 服务总览（Email）：<https://appriseit.com/services/#email>
-- URL 构造器（可视化生成）：<https://appriseit.com/tools/url-builder/>
+- Apprise 服务文档：[Email](https://appriseit.com/services/email)

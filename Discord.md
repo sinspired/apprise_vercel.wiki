@@ -1,5 +1,5 @@
-````markdown
 # Discord
+
 > [!TIP]
 > **Discord** 支持通过 Webhook 向频道发送通知消息。[ⓘ 查看详细教程](https://appriseit.com/services/discord)
 
@@ -21,8 +21,8 @@ discord://123456789012345678/abcdefghijklmnopqrstuvwxyz
 
 ## 📘 使用文档
 
-(https://discord.com/developers/docs/resources/webhook)
+- Apprise 服务文档：[Discord](https://discord.com/developers/docs/resources/webhook)
 
 ## 📥 下载
 
-官网：(https://discord.com)
+[官网](https://discord.com)
