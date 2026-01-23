@@ -6,7 +6,7 @@
 
 | 目标 | 快速上手 | 平台 | 快速格式 |
 | :-------------------| :-| :-: | :-----------------------------------|
-| [Bark ⓘ](Bark) | ⭐⭐⭐⭐⭐ | iOS | `bark://DEVICE_KEY` |
+| [Bark ⓘ](Bark) | ⭐⭐⭐⭐⭐ | iOS | `bark://{host}/{device_key}` |
 | [Ntfy ⓘ](Ntfy) | ⭐⭐⭐⭐⭐ | iOS + Android | `ntfy://TOPIC` |
 
 ## 🗨️ 社交软件通知
