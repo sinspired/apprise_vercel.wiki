@@ -14,7 +14,7 @@
 
 ## ⚡️ 快速步骤
 
-1. 申请 X 开发者账号，在开发者后台创建应用
+1. 你需要在 developer.x.com 申请 X 开发者账号，在开发者后台创建应用
 2. 获取 `Consumer Key/Secret` 与 `Access Token/Secret`
 3. 选择是否使用 `?mode=tweet` 发布推文，或默认行为（可能为私信/自发）
 4. 按 URL 格式拼接，Enjoy! 🎉
