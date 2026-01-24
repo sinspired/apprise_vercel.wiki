@@ -5,18 +5,36 @@
 
 ## 📦 URL 格式
 
-`wecom://{corp_id}/{agent_id}/{secret}`
+`wecombot://{botkey}`
 
 ## ⚡️ 快速步骤
 
-1. 登录企业微信管理后台，创建一个应用  
-2. 获取 `{corp_id}`、`{agent_id}` 与 `{secret}`  
-3. 按格式拼接目标 `URL`，Enjoy! 🎉
+### 💻 PC版WeCom
+
+1. 在PC版WeCom上，找到目标WeCom组来接收报警通知。
+2. 右键点击WeCom组。在弹出的窗口中，点击“添加组机器人”。
+3. 在弹出的窗口中，点击创建机器人。
+4. 在弹出的窗口中，输入自定义机器人名称并点击添加。
+5. 你将获得一个看起来像以下的 Webhook URL：
+`https://qyapi.weixin.qq.com/cgi-bin/webhook/send?key=abcd`
+
+### ⚛️ WeCom 网页版
+
+1. 在WebCom for Web中，打开目标WeCom群组以接收报警通知。
+2. 点击右上角的组设置图标。
+3. 在组设置页面，选择“组机器人”>添加机器人。
+4. 在添加机器人管理页面，输入新机器人的自定义名称。
+5. 点击添加
+6. 你将获得一个看起来像以下的Webhook URL：
+`https://qyapi.weixin.qq.com/cgi-bin/webhook/send?key=abcd`
+
+7. 按格式拼接目标 `URL`，Enjoy! 🎉
 
 ### 示例
 
 ```bash
-wecom://ww1234567890abcd/1000002/abcdefghijklmnopqrstuvwx
+wecombot://{botkey}
+https://qyapi.weixin.qq.com/cgi-bin/webhook/send?key=abcd
 ```
 
 ## 📘 使用文档
