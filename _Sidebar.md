@@ -19,7 +19,8 @@
 - [X (Twitter)](X)
 - [飞书](Feishu)
 - [钉钉](DingTalk)
-- [企业微信](WeCom)
+- [企业微信应用](WeComAPI)
+- [企业微信群组机器人](WeComBot)
 - [邮件 (Email)](Email)
 
 ## 👥 讨论
