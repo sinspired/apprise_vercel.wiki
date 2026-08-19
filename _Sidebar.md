@@ -26,3 +26,7 @@
 ## 👥 讨论
 
 > Telegram 频道: [关注](https://t.me/sinspired_ai)  
+
+## 🌍 域名相关
+
+[![域名注册](https://img.shields.io/badge/DigitalPlat-注册免费域名-2563eb?style=flat-square&logo=databricks&logoColor=ffffff)](https://dashboard.digitalplat.org/signup?ref=HZcosTVlmQ)
